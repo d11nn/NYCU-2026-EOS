@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" font-family="'Noto Sans CJK TC','PingFang TC','Microsoft JhengHei','Droid Sans Fallback',sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="40" width="160" height="120" rx="10" fill="#f1f3f4" stroke="#5f6368" stroke-width="2"/>
+<text x="100.0" y="84.0" font-size="16" fill="#5f6368" text-anchor="middle" font-weight="bold">輸入</text>
+<text x="100.0" y="108.0" font-size="13.5" fill="#202124" text-anchor="middle">16 格 × 90 個特徵</text>
+<text x="100.0" y="129.0" font-size="13.5" fill="#202124" text-anchor="middle">（約 2.1 秒）</text>
+<rect x="208" y="40" width="160" height="120" rx="10" fill="#e8f0fe" stroke="#3367d6" stroke-width="2"/>
+<text x="288.0" y="84.0" font-size="16" fill="#3367d6" text-anchor="middle" font-weight="bold">Stem</text>
+<text x="288.0" y="108.0" font-size="13.5" fill="#202124" text-anchor="middle">1D 卷積，核寬 3</text>
+<text x="288.0" y="129.0" font-size="13.5" fill="#202124" text-anchor="middle">96 個通道</text>
+<rect x="396" y="40" width="160" height="120" rx="10" fill="#e8f0fe" stroke="#3367d6" stroke-width="2"/>
+<text x="476.0" y="84.0" font-size="16" fill="#3367d6" text-anchor="middle" font-weight="bold">殘差塊 × 3</text>
+<text x="476.0" y="108.0" font-size="13.5" fill="#202124" text-anchor="middle">兩層 1D 卷積</text>
+<text x="476.0" y="129.0" font-size="13.5" fill="#202124" text-anchor="middle">第二層間隔 1、2、4 格</text>
+<rect x="584" y="40" width="160" height="120" rx="10" fill="#fef3e0" stroke="#e37400" stroke-width="2"/>
+<text x="664.0" y="84.0" font-size="16" fill="#e37400" text-anchor="middle" font-weight="bold">池化</text>
+<text x="664.0" y="108.0" font-size="13.5" fill="#202124" text-anchor="middle">平均 + 最大值</text>
+<text x="664.0" y="129.0" font-size="13.5" fill="#202124" text-anchor="middle">+ 中間那一格 = 288</text>
+<rect x="772" y="40" width="168" height="120" rx="10" fill="#fce8e6" stroke="#c5221f" stroke-width="2"/>
+<text x="856.0" y="84.0" font-size="16" fill="#c5221f" text-anchor="middle" font-weight="bold">全連接</text>
+<text x="856.0" y="108.0" font-size="13.5" fill="#202124" text-anchor="middle">288 → 16 類</text>
+<text x="856.0" y="129.0" font-size="13.5" fill="#202124" text-anchor="middle">15 個動作 + none</text>
+<path d="M180 100 L206 100" fill="none" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M368 100 L394 100" fill="none" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M556 100 L582 100" fill="none" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M744 100 L770 100" fill="none" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="20" y="200" width="920" height="100" rx="10" fill="#e6f4ea" stroke="#1e8e3e" stroke-width="2"/>
+<text x="480.0" y="234.0" font-size="16" fill="#1e8e3e" text-anchor="middle" font-weight="bold">16 個網路，機率取平均</text>
+<text x="480.0" y="258.0" font-size="13.5" fill="#202124" text-anchor="middle">關節位置 × 7、骨頭方向 × 3、關節移動 × 3、骨頭移動 × 3</text>
+<text x="480.0" y="279.0" font-size="13.5" fill="#202124" text-anchor="middle">同一個結構，換輸入種類和亂數種子；每個網路約 19.7 萬個參數</text>
+</svg>

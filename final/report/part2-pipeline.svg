@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" font-family="'Noto Sans CJK TC','PingFang TC','Microsoft JhengHei','Droid Sans Fallback',sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="330" y="14" width="300" height="70" rx="10" fill="#f3e8fd" stroke="#8430ce" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="480.0" y="44.0" font-size="16" fill="#8430ce" text-anchor="middle" font-weight="bold">時間分配（總預算 540 秒）</text>
+<text x="480.0" y="68.0" font-size="13.5" fill="#202124" text-anchor="middle">先估存圖和分類要多久，剩下的決定縮放倍率</text>
+<rect x="20" y="125" width="270" height="110" rx="10" fill="#f1f3f4" stroke="#5f6368" stroke-width="2"/>
+<text x="155.0" y="164.0" font-size="16" fill="#5f6368" text-anchor="middle" font-weight="bold">① 掃描（1/4 大小）</text>
+<text x="155.0" y="188.0" font-size="13.5" fill="#202124" text-anchor="middle">找出每個子影片的位置</text>
+<text x="155.0" y="209.0" font-size="13.5" fill="#202124" text-anchor="middle">色彩分布大變 = 換鏡頭</text>
+<rect x="345" y="125" width="270" height="110" rx="10" fill="#e8f0fe" stroke="#3367d6" stroke-width="2"/>
+<text x="480.0" y="164.0" font-size="16" fill="#3367d6" text-anchor="middle" font-weight="bold">② 姿態偵測：第一輪</text>
+<text x="480.0" y="188.0" font-size="13.5" fill="#202124" text-anchor="middle">每 4 格 + 每個鏡頭的頭尾</text>
+<text x="480.0" y="209.0" font-size="13.5" fill="#202124" text-anchor="middle">看整個子影片</text>
+<rect x="670" y="125" width="270" height="110" rx="10" fill="#e8f0fe" stroke="#3367d6" stroke-width="2"/>
+<text x="805.0" y="164.0" font-size="16" fill="#3367d6" text-anchor="middle" font-weight="bold">③ 姿態偵測：第二輪</text>
+<text x="805.0" y="188.0" font-size="13.5" fill="#202124" text-anchor="middle">其他格子</text>
+<text x="805.0" y="209.0" font-size="13.5" fill="#202124" text-anchor="middle">只看有人的範圍（約 60%）</text>
+<rect x="670" y="285" width="270" height="110" rx="10" fill="#fef3e0" stroke="#e37400" stroke-width="2"/>
+<text x="805.0" y="324.0" font-size="16" fill="#e37400" text-anchor="middle" font-weight="bold">④ 追蹤 + 內插</text>
+<text x="805.0" y="348.0" font-size="13.5" fill="#202124" text-anchor="middle">整部影片跑完才接</text>
+<text x="805.0" y="369.0" font-size="13.5" fill="#202124" text-anchor="middle">沒跑到的格子用前後補</text>
+<rect x="345" y="285" width="270" height="110" rx="10" fill="#fce8e6" stroke="#c5221f" stroke-width="2"/>
+<text x="480.0" y="324.0" font-size="16" fill="#c5221f" text-anchor="middle" font-weight="bold">⑤ 動作分類</text>
+<text x="480.0" y="348.0" font-size="13.5" fill="#202124" text-anchor="middle">16 個骨架網路，機率取平均</text>
+<text x="480.0" y="369.0" font-size="13.5" fill="#202124" text-anchor="middle">Viterbi 解碼 + 幾條規則</text>
+<rect x="20" y="285" width="270" height="110" rx="10" fill="#e6f4ea" stroke="#1e8e3e" stroke-width="2"/>
+<text x="155.0" y="324.0" font-size="16" fill="#1e8e3e" text-anchor="middle" font-weight="bold">⑥ 輸出</text>
+<text x="155.0" y="348.0" font-size="13.5" fill="#202124" text-anchor="middle">先寫 result.csv</text>
+<text x="155.0" y="369.0" font-size="13.5" fill="#202124" text-anchor="middle">再畫框存 result_frames/</text>
+<path d="M290 180 L343 180" fill="none" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M615 180 L668 180" fill="none" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M900 235 L900 283" fill="none" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M670 340 L617 340" fill="none" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M345 340 L292 340" fill="none" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M480 84 L480 123" fill="none" stroke="#5f6368" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<path d="M630 49 L900 49 L900 123" fill="none" stroke="#5f6368" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="155.0" y="255.0" font-size="13" fill="#5f6368" text-anchor="middle">10.5 秒</text>
+<text x="480.0" y="255.0" font-size="13" fill="#5f6368" text-anchor="middle">230.0 秒</text>
+<text x="805.0" y="255.0" font-size="13" fill="#5f6368" text-anchor="middle">149.6 秒</text>
+<text x="480.0" y="415.0" font-size="13" fill="#5f6368" text-anchor="middle">58.3 秒</text>
+<text x="155.0" y="415.0" font-size="13" fill="#5f6368" text-anchor="middle">69.8 秒</text>
+<text x="940.0" y="415.0" font-size="13" fill="#5f6368" text-anchor="end">板子實測，450 格，總共 518.3 秒</text>
+</svg>
